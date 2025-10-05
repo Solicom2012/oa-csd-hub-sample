@@ -1,0 +1,11 @@
+{
+  "title": "مدیریت سمت‌ها",
+  "fields": [
+    { "name": "level", "type": "number", "label": "سطح", "readonly": true },
+    { "name": "title", "type": "select", "options": ["کارشناس", "مدیر", "ناظر"] },
+    { "name": "postNumber", "type": "number", "label": "شماره پست" },
+    { "name": "defaultJobTitle", "type": "text", "label": "سمت پیش‌فرض" },
+    { "name": "userJobTitle", "type": "text", "label": "سمت کاربر" }
+  ],
+  "actions": ["add", "edit", "delete"]
+}
